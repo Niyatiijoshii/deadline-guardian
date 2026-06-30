@@ -1,0 +1,179 @@
+.analysis-page {
+  min-height: 100vh;
+  background: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.analysis-card {
+  width: 100%;
+  max-width: 850px;
+  background: #f8f8f8;
+  border-radius: 24px;
+  padding: 40px;
+  border: 1px solid #d8d8d8;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.analysis-title {
+  font-size: 2.6rem;
+  color: #2b2e36;
+  margin-bottom: 30px;
+}
+
+.analysis-item {
+  margin-bottom: 28px;
+}
+
+.analysis-item h3 {
+  color: #2b2e36;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.analysis-item p,
+.analysis-item li {
+  color: #5d6168;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.analysis-item ul {
+  padding-left: 22px;
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #777;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 25px;
+  transition: 0.25s;
+}
+
+.back-btn:hover {
+  color: #ff6666;
+}
+
+.save-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: #ff6666;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.save-btn:hover {
+  background: #ff5555;
+  transform: translateY(-2px);
+}
+
+/* ---------- BADGES ---------- */
+
+.badge,
+.risk-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 30px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.low {
+  background: #4CAF50;
+}
+
+.medium {
+  background: #F4B400;
+}
+
+.high {
+  background: #FB8C00;
+}
+
+.critical {
+  background: #D62828;
+}
+
+.risk-badge {
+  background: #444;
+}
+
+/* ---------- GUARDIAN ALERT ---------- */
+
+.guardian-alert {
+  border: 3px solid #d62828;
+  box-shadow: 0 0 25px rgba(214, 40, 40, 0.15);
+}
+
+.guardian-alert .analysis-title {
+  color: #d62828;
+}
+
+.guardian-alert h3 {
+  color: #d62828;
+}
+
+.guardian-alert::before {
+  content: "🚨 CRITICAL DEADLINE";
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 8px 18px;
+  background: #d62828;
+  color: white;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+/* ---------- TOAST ---------- */
+
+.toast {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  background: #2b2e36;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 14px;
+  box-shadow: 0 12px 25px rgba(0,0,0,.2);
+  animation: slideIn .3s ease;
+}
+
+@keyframes slideIn {
+
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .analysis-card {
+    padding: 28px;
+  }
+
+  .analysis-title {
+    font-size: 2rem;
+  }
+
+}

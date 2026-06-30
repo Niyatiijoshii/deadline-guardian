@@ -1,0 +1,144 @@
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.task-card {
+  background: #f8f8f8;
+  border-radius: 20px;
+  padding: 22px;
+  border-left: 8px solid #d3d3d3;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+  transition: .25s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+}
+
+.task-card h3 {
+  color: #2b2e36;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.task-card p {
+  color: #666c75;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.priority-badge {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Priority badge */
+
+.priority-badge.low {
+  background: #4CAF50;
+}
+
+.priority-badge.medium {
+  background: #F4B400;
+}
+
+.priority-badge.high {
+  background: #FB8C00;
+}
+
+.priority-badge.critical {
+  background: #D62828;
+}
+
+/* Left border colors */
+
+.task-card.low {
+  border-left-color: #4CAF50;
+}
+
+.task-card.medium {
+  border-left-color: #F4B400;
+}
+
+.task-card.high {
+  border-left-color: #FB8C00;
+}
+
+.task-card.critical {
+  border-left-color: #D62828;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.task-buttons button {
+  flex: 1;
+  border: none;
+  border-radius: 12px;
+  padding: 11px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: .25s;
+}
+
+.task-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+.view-btn {
+  background: #5b8cff;
+  color: white;
+}
+
+.view-btn:hover {
+  background: #4778ef;
+}
+
+.reanalyze-btn {
+  background: #7C3AED;
+  color: white;
+}
+
+.reanalyze-btn:hover {
+  background: #6D28D9;
+}
+
+.complete-btn {
+  background: #36b44f;
+  color: white;
+}
+
+.complete-btn:hover {
+  background: #2d9c44;
+}
+
+.delete-btn {
+  background: #E63946;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #d62839;
+}
+
+.empty-tasks {
+  text-align: center;
+  padding: 70px;
+  color: #666c75;
+}
+
+.empty-tasks h2 {
+  color: #2b2e36;
+  margin-bottom: 12px;
+}
